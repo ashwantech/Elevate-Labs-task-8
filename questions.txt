@@ -1,0 +1,55 @@
+What is the capital of France?
+A) London
+B) Berlin
+C) Paris
+D) Madrid
+C
+
+Which programming language is known for its use in web development?
+A) Python
+B) JavaScript
+C) C++
+D) Java
+B
+
+What does CPU stand for?
+A) Computer Processing Unit
+B) Central Processing Unit
+C) Central Program Utility
+D) Computer Program Unit
+B
+
+Which of these is not a Python framework?
+A) Django
+B) Flask
+C) Spring
+D) FastAPI
+C
+
+What year was Java created?
+A) 1991
+B) 1995
+C) 1998
+D) 2000
+B
+
+Which data structure uses LIFO (Last-In-First-Out) principle?
+A) Queue
+B) Stack
+C) Array
+D) Linked List
+B
+
+What is the default value of a boolean variable in Java?
+A) true
+B) false
+C) null
+D) 0
+B
+
+Which keyword is used to inherit a class in Java?
+A) implements
+B) extends
+C) inherits
+D) super
+B
